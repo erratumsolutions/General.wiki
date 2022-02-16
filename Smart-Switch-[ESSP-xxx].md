@@ -48,8 +48,5 @@
 <!-- <b>For more details you can either ask questions here or you can chat from android app itself</b> -->
 <p align="right"><i><b>For more details you can chat from android app itself</b></i></p>
 
-<hr>
-
-
 </body>
 </html>
