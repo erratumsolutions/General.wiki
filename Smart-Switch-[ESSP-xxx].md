@@ -4,10 +4,7 @@
 
 <h1 align="justify">Smart Switch [ESSP-xxx]</h1>
 
-<table style="border: none;">
-	<tr>
-		<td>
-			<h4>Product description</h4>
+<h4>Product description</h4>
 			<ul> 		
 				<li align="justify"> This is a ESP8266 based relay module which is pre loaded to work with our software</li> 
 				<li align="justify">This can connect to our android software and the relay can be controlled from Android phone from anywhere through internet</li> 
@@ -15,11 +12,8 @@
 				<li align="justify">You can download the application from Play Store. Please search for app <b>Smart Access, Erratum Solutions</b> in play store or scan the QR Code</li> 
 				<li align="justify"><b>Support only Android phones. Please make sure your phone support the software before buying product</b></li> 
 			</ul>
-		</td> 
-		<td width="50"></td>
-		<td><img src="https://erratums.com/images/sa-app-qrcode.jpg" height="200"></td>
-	</tr>
-</table>
+
+<img src="https://user-images.githubusercontent.com/48981144/154271850-69e06843-3aee-41a8-9aed-57980519b126.jpg" height="200">
 
 <h4>Register Device</h4> 
 <ul align="justify"> 	
@@ -56,16 +50,6 @@
 
 <hr>
 
-<table align="right">
-    <tr align="right">
-        <td>
-            <div><b><a href="https://erratums.com/contact.html" target="_blank">Contact us</a></b></div>
-            <div><b><a href="https://erratums.com" target="_blank">Erratum Solutions</a></b></div>
-        </td>
-        <td width="5">
-        <td><img src="images/erratums.png" width="40" height="40"></td>
-    </tr>
-</table>
 
 </body>
 </html>
